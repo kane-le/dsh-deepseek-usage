@@ -1,0 +1,5 @@
+# dsh-deepseek-usage bundle patch: inserts the /usage command plugin into the
+# profile's layer stack once the commands service is available.
+- insert:
+    - id: deepseek-usage
+      name: 'dsh-deepseek-usage'

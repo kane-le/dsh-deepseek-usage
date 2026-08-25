@@ -1,0 +1,37 @@
+{
+  "name": "dsh-deepseek-usage",
+  "version": "0.1.0",
+  "description": "DeepSeek API 用量与余额查看插件：/usage 命令实时查询账户余额（官方 user/balance 接口），并汇总本机 DSH 会话日志中的 token 用量。",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "usage",
+    "balance"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "kane-le",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kane-le/dsh-deepseek-usage.git"
+  },
+  "homepage": "https://github.com/kane-le/dsh-deepseek-usage"
+}
